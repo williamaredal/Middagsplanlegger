@@ -648,6 +648,8 @@ Server med gressløk og sitronbåter ved siden av.
             "ts pepper": 0.25,
             "ss olivenolje": 0.5,
             "stk hvitløksbåt": 0.5,
+            "g potet": 150,
+            "g grønnsaker": 150,
             "dl vann": 0.25,
             "ss soyasaus": 0.75,
             "ss honning": 0.75,
@@ -657,11 +659,10 @@ Server med gressløk og sitronbåter ved siden av.
             "ts sesamolje": 0.25,
         },
         Recipe: `Honningglaserte laks med sitron oppskrift:
-1. Bland sammen sausen uten hvitløk og maisenna.
-2. Varm opp en stekepanne på medium høy varme og ha i olivenolje.
-3. Krydre laksefiletene lett med salt og pepper. Stek dem på begge sider til de er gjennomstekte, eller slik du foretrekker laksen. Legg til side på et fat.
-4. I den resterende oljen stekes hvitløk til den er gyllen.
-5. Senk varmen til medium og hell i sausen. Smak til med mer sitron eller honning etter behov, og bland inn maisenna.
+1. Kok poteter og grønnsaker.
+2. Bland sammen sausen med hvitløk og maisenna.
+3. Krydre laksefiletene lett med salt og pepper. Stek dem på begge sider på høy varme. Legg til side på et fat.
+5. Senk varmen til medium og hell i sausen.
 6. La sausen småkoke noen minutter til den tykner lett.
 7. Server laksen med den glaserte sausen over. Passer godt med ris eller grønnsaker ved siden av.
 `,
