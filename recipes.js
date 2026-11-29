@@ -207,7 +207,7 @@ Server gjerne på varme tallerkener og høvle over litt mer ost ved servering. F
             "ts salt": 0.5,
             "ts pepper": 0.25,
             "ss tørket oregano": 0.25,
-            "g fetaost": 25,
+            "g fetaost": 50,
         },
         Recipe: `Kylling med søtpotet og grønnkål oppskrift
 1. Skrell søtpoteten og skjær den i små terninger. Grovhakk hvitløk og kutt kylling i større biter.
@@ -697,7 +697,7 @@ Server med gressløk og sitronbåter ved siden av.
         Ingredients: {
             "g laksefilet": 100,
             "g cherrytomater": 100,
-            "g fetaost": 60,
+            "g fetaost": 120,
             "g pasta": 80,
             "ss olivenolje": 0.5,
             "ts salt": 0.25,
